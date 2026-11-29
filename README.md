@@ -4,7 +4,7 @@ A collection of hands-on projects in **Robotics, whole body control, Real time c
 
 ## Projects
 
-### 1. Real time control - [realtime-motor-control/simple_bldc_preempt](https://github.com/Pagariya/I_pagariya/tree/master/realtime-motor-control/simple_bldc_preempt)
+### 1. Real time control - https://github.com/Pagariya/I_pagariya/tree/master/esp32-freertos-motor-control and [realtime-motor-control/simple_bldc_preempt](https://github.com/Pagariya/I_pagariya/tree/master/realtime-motor-control/simple_bldc_preempt)
 
 ### 2. Whole Body Control [Universal Robot Control Framework](whole-body-control/universal-robot-control)
 Modular **C++20** framework built with **Pinocchio and Eigen**, featuring URDF-based robot modeling, rigid-body dynamics (**CRBA, RNEA, ABA**), computed-torque control, and 3D Cartesian impedance control.
