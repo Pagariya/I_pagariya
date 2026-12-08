@@ -1,4 +1,4 @@
-## NEURA Robotics Take-Home Assignment
+## VISION GUIDED PICK AND PLACE APPLICATION
 
 A Python prototype for detecting rectangular parts in a top-view image, transforming their image coordinates into robot-frame pick poses, and executing a simulated pick-and-place sequence. The implementation uses a software-only robot interface; no physical robot or safety controller is connected.
 
