@@ -13,7 +13,7 @@ A collection of hands-on projects in **Robotics, whole body control, Real time c
 
 ### 2. Vision-Based Robotic Pick and Place
 
-[Vision-Based Pick and Place]([vision_pick_and_place](https://github.com/Pagariya/I_pagariya/tree/master/vision-guided-pick-and-place))
+[Vision-Based Pick and Place](https://github.com/Pagariya/I_pagariya/tree/master/vision-guided-pick-and-place)
 
 OpenCV-based object detection, orientation estimation, pixel-to-robot coordinate transformation using affine calibration, and automated pick-and-place sequencing with motion timeouts, gripper retries, and a simulated robot interface.
 
